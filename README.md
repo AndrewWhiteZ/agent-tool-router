@@ -1,5 +1,7 @@
 # Агент с выбором инструментов (LangChain + DeepSeek + Langfuse)
 
+<img width="1447" height="564" alt="image" src="https://github.com/user-attachments/assets/c0aa5be1-9399-4f2b-ad06-7d92fe666a28" />
+
 Учебный проект: агент, который **сам выбирает нужный инструмент (tool)** в зависимости от
 запроса пользователя. Реализовано **4 инструмента**, **логирование выбора инструмента**,
 **память диалога** (SQLite/Postgres через SQLAlchemy) и **трейсинг Langfuse**.
