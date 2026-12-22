@@ -1,6 +1,8 @@
 # Агент с выбором инструментов (LangChain + DeepSeek + Langfuse)
 
-<img width="1447" height="564" alt="image" src="https://github.com/user-attachments/assets/c0aa5be1-9399-4f2b-ad06-7d92fe666a28" />
+<img width="1040" height="499" alt="image" src="https://github.com/user-attachments/assets/8609d6a6-f91c-487f-85aa-966dcd80f093" />
+
+<img width="2558" height="1345" alt="image" src="https://github.com/user-attachments/assets/db40d22a-87dd-45cc-826d-7e69c52b1fe9" />
 
 Учебный проект: агент, который **сам выбирает нужный инструмент (tool)** в зависимости от
 запроса пользователя. Реализовано **4 инструмента**, **логирование выбора инструмента**,
